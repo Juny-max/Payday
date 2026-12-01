@@ -2,7 +2,7 @@
 <h1 align="center">Payday</h1>
 <p align="center"><strong>Give your money a plan. Get on with your month.</strong></p>
 <p align="center">A Windows desktop budgeting app for payday decisions, occasional adjustments, and the things you want to build towards.</p>
-<p align="center"><a href="https://github.com/Juny-max/Payday/releases/latest">Download for Windows</a> &middot; <a href="https://github.com/Juny-max/Payday/issues">Report an issue</a> &middot; <a href="#getting-started">Getting started</a></p>
+<p align="center"><a href="https://github.com/Juny-max/Payday/releases/latest">Download for Windows</a> &middot; <a href="https://github.com/Juny-max/Payday/issues">Report an issue</a> &middot; <a href="#getting-started">Getting started</a> &middot; <a href="https://buymeacoffee.com/junybase">Buy me a coffee</a></p>
 
 ---
 
@@ -80,6 +80,10 @@ Older versions without update support need one manual installation of version 1.
 ## Project status
 
 Payday is an actively developed personal budgeting tool. It records plans rather than actual bank balances, does not connect to banks, and does not guarantee that AI suggestions fit every personal situation. Review the figures before committing a payday.
+
+## Support Payday
+
+Payday is free and built independently. If it helps you plan your month with less stress, you can [buy me a coffee](https://buymeacoffee.com/junybase).
 
 ## Feedback and bug reports
 
